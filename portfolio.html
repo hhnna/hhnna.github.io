@@ -16,7 +16,7 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   height: 100vh;
-  overflow: hidden; /* prevent page-level scroll */
+  overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -40,13 +40,12 @@ body {
   align-items: center;
 }
 
-/* each project box — simplified */
 .box.main {
   padding: 20px;
   border-radius: 8px;
-  background: none;        /* ❌ no background bubble */
-  box-shadow: none;        /* ❌ no shadow */
-  border: 2px solid black; /* ✔ simple outline (optional) */
+  background: none;
+  box-shadow: none;
+  border: 2px solid black;
   width: 100%;
   max-width: 700px;
   backdrop-filter: blur(6px);
@@ -57,7 +56,6 @@ h1, h2 {
   color: black;
 }
 
-/* iframe styling */
 .box iframe {
   width: 100%;
   height: 320px;
@@ -89,29 +87,28 @@ button {
   display: inline-block;
   position: relative;
   transition: 0.5s;
-  padding-left: 0; /* default */
+  padding-left: 0;
 }
 
 .button2 span:before {
   content: '\00ab';
   position: absolute;
-  left: -25px;    /* start slightly left */
+  left: -25px;
   top: 0;
-  opacity: 0;     /* invisible initially */
+  opacity: 0;
   transition: 0.5s;
 }
 
 .button2:hover span {
-  padding-left: 25px; /* text moves right */
+  padding-left: 25px;
 }
 
 .button2:hover span:before {
-  opacity: 1;   /* arrow becomes visible */
-  left: 0;      /* slide in next to text */
+  opacity: 1;
+  left: 0;
 }
 
 
-/* responsive */
 @media (max-width: 700px) {
   .page-content {
     width: 95%;
@@ -141,30 +138,10 @@ button {
         <button class="button2" role="button" style="vertical-align:middle" onclick="window.location.href='https://ihprclps.neocities.org/';"><span>back home</span></button>
       </header> 
       
-    <div class="box main single-column main-wrapper">
+    <!-- <div class="box main single-column main-wrapper">
       <h2><a href="https://devpost.com/software/dragon-s-vault">dragon's vault (DubHacks 2025)</a></h2>
       <img src="dh.jpg" alt="DubHacks Project" width="550" height="320" style="border:1px solid #EEE; border-radius:10px;overflow:auto;" frameborder="0" scrolling="no">
-    </div>
-    
-    <div class="box main single-column main-wrapper">
-      <h2><a href="converter.html">unit converter (JS)</a></h2>
-      <iframe src="converter.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
-    </div>
-    
-    <div class="box main single-column main-wrapper">
-      <h2><a href="https://codepen.io/hhnna/pen/oNMEQzg">infinite heart animation (CSS)</a></h2>
-      <iframe src="https://hhnna.neocities.org/heart" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
-    </div>
-    
-    <div class="box main single-column main-wrapper">
-      <h2><a href="loading1.html">3d loading animation (CSS)</a></h2>
-      <iframe src="loading1.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
-    </div>
-    
-    <div class="box main single-column main-wrapper">
-      <h2><a href="glowing.html">glowing text animation (CSS)</a></h2>
-      <iframe src="glowing.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
-    </div>
+    </div> -->
   
       <header class="footer box">
         <button class="button2" role="button" style="vertical-align:middle" onclick="window.location.href='https://ihprclps.neocities.org/';"><span>back home</span></button>

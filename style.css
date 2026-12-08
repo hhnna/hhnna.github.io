@@ -2,11 +2,11 @@ html, body {
   margin: 0;
   padding: 0;
   height: 100%;
-  overflow: hidden; /* prevent page scroll */
+  overflow: hidden;
 }
 
 .background {
-  position: fixed;   /* truly pinned */
+  position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
@@ -19,8 +19,8 @@ html, body {
 
 .page-content {
   position: relative;
-  max-height: 100vh; /* fit inside viewport */
-  overflow-y: auto;  /* scrollable internally */
+  max-height: 100vh;
+  overflow-y: auto;
   width: 90%;
   max-width: 800px;
   margin: auto;
