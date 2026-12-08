@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hanna's portfolio</title>
+    <link rel="stylesheet" href="aos-by-red.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://res.cloudinary.com/dubgaaw74/image/upload/v1692828347/IMG_0157_sdumlg.png");
+  background-color: #cccccc;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  overflow: hidden; /* prevent page-level scroll */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* scrollable center panel */
+.page-content {
+  width: 90%;
+  max-width: 800px;
+  max-height: 85vh;
+  overflow-y: scroll;
+  padding: 20px;
+  box-sizing: border-box;
+
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  text-align: center;
+  align-items: center;
+}
+
+/* each project box — simplified */
+.box.main {
+  padding: 20px;
+  border-radius: 8px;
+  background: none;        /* ❌ no background bubble */
+  box-shadow: none;        /* ❌ no shadow */
+  border: 2px solid black; /* ✔ simple outline (optional) */
+  width: 100%;
+  max-width: 700px;
+  backdrop-filter: blur(6px);
+}
+
+h1, h2 {
+  margin: 0 0 10px 0;
+  color: black;
+}
+
+/* iframe styling */
+.box iframe {
+  width: 100%;
+  height: 320px;
+  border-radius: 6px;
+  border: 2px solid black;
+  background: white;
+}
+
+a {
+  color: black;
+  text-decoration: underline;
+}
+
+button {
+  background-color: transparent;
+  font-family: 'Arial', sans-serif;
+  font-style: italic;
+  border: 0px;
+}
+
+.button2 {
+  font-size: 30px;
+  border: 3px solid black;
+  background: transparent;
+}
+
+.button2 span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+  padding-left: 0; /* default */
+}
+
+.button2 span:before {
+  content: '\00ab';
+  position: absolute;
+  left: -25px;    /* start slightly left */
+  top: 0;
+  opacity: 0;     /* invisible initially */
+  transition: 0.5s;
+}
+
+.button2:hover span {
+  padding-left: 25px; /* text moves right */
+}
+
+.button2:hover span:before {
+  opacity: 1;   /* arrow becomes visible */
+  left: 0;      /* slide in next to text */
+}
+
+
+/* responsive */
+@media (max-width: 700px) {
+  .page-content {
+    width: 95%;
+    height: 80vh;
+  }
+
+  .box iframe {
+    height: 230px;
+  }
+}
+
+    </style>
+  </head>
+  <body class="wrapper">
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+          <script>
+            AOS.init({
+              duration: 3000,
+              once: true,
+            });
+          </script>
+  <div class="page-content" data-aos="fade-up" data-aos-duration="900">
+    
+    
+      <header class="title box" data-aos="fade-up" data-aos-duration="500">
+        <h1>hanna's portfolio</h1>
+        <button class="button2" role="button" style="vertical-align:middle" onclick="window.location.href='https://ihprclps.neocities.org/';"><span>back home</span></button>
+      </header> 
+      
+    <div class="box main single-column main-wrapper">
+      <h2><a href="https://devpost.com/software/dragon-s-vault">dragon's vault (DubHacks 2025)</a></h2>
+      <img src="dh.jpg" alt="DubHacks Project" width="550" height="320" style="border:1px solid #EEE; border-radius:10px;overflow:auto;" frameborder="0" scrolling="no">
+    </div>
+    
+    <div class="box main single-column main-wrapper">
+      <h2><a href="converter.html">unit converter (JS)</a></h2>
+      <iframe src="converter.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
+    </div>
+    
+    <div class="box main single-column main-wrapper">
+      <h2><a href="https://codepen.io/hhnna/pen/oNMEQzg">infinite heart animation (CSS)</a></h2>
+      <iframe src="https://hhnna.neocities.org/heart" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
+    </div>
+    
+    <div class="box main single-column main-wrapper">
+      <h2><a href="loading1.html">3d loading animation (CSS)</a></h2>
+      <iframe src="loading1.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
+    </div>
+    
+    <div class="box main single-column main-wrapper">
+      <h2><a href="glowing.html">glowing text animation (CSS)</a></h2>
+      <iframe src="glowing.html" width="605" height="320" style="border:1px solid #EEE; border-radius:10px;width:605px;height:320px;overflow:auto;" frameborder="0" scrolling="no"></iframe>
+    </div>
+  
+      <header class="footer box">
+        <button class="button2" role="button" style="vertical-align:middle" onclick="window.location.href='https://ihprclps.neocities.org/';"><span>back home</span></button>
+      </header>
+  </div>
+  </body>
+</html>
